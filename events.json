@@ -1,0 +1,30 @@
+[
+  {
+    "name": "facebook/react",
+    "description": "The library for web and native user interfaces.",
+    "url": "https://github.com/facebook/react",
+    "language": "JavaScript",
+    "starred_at": "2026-11-28"
+  },
+  {
+    "name": "python/cpython",
+    "description": "The Python programming language.",
+    "url": "https://github.com/python/cpython",
+    "language": "Python",
+    "starred_at": "2026-11-25"
+  },
+  {
+    "name": "rust-lang/rust",
+    "description": "Empowering everyone to build reliable and efficient software.",
+    "url": "https://github.com/rust-lang/rust",
+    "language": "Rust",
+    "starred_at": "2026-11-20"
+  },
+  {
+    "name": "microsoft/vscode",
+    "description": "Visual Studio Code — a code editor optimized for building and debugging modern web applications.",
+    "url": "https://github.com/microsoft/vscode",
+    "language": "TypeScript",
+    "starred_at": "2026-11-16"
+  }
+]
